@@ -1,0 +1,2 @@
+# E-Commerce_Sales_Dashboard
+This project is a Tableau dashboard built using the **Sample Superstore** dataset. The dashboard provides interactive visualizations to analyze sales, profit, quantity, returns, and geographical performance across different regions.  The purpose of this project is to help businesses monitor key performance indicators (KPIs), identify profitable areas, and make data-driven decisions.
